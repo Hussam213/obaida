@@ -7,7 +7,7 @@
 <script>
 (async function(){
   try{
-    const r=await fetch('game-1.11.3.bin',{cache:'no-cache'});
+    const r=await fetch('game-1.11.4.bin',{cache:'no-cache'});
     const buf=await r.arrayBuffer();
     const ds=new DecompressionStream('gzip');
     const text=await new Response(new Blob([buf]).stream().pipeThrough(ds)).text();
