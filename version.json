@@ -1,1 +1,1 @@
-{"version":"1.11.9","code":29,"apk":"OBAIDA-1.11.9.apk","sha256":"484df048c9fc0b4287785b5f410b6cde8072c8dc997e0fea0c7de5ca5336fb83","size":324480,"notes":"1.11.9: دمج ميش الشخصية — draw calls اقل (128 -> 101) من غير تغيير في الشكل"}
+{"version":"1.12.0","code":30,"apk":"OBAIDA-1.12.0.apk","sha256":"8218df6d0cd5d9e0c38f4b23dd27c1cb2eee1cca5c40918fac3638caa3eb4473","size":324480,"notes":"1.12.0: وضع الجودة المنخفضة بقى أخف فعلاً — 89 draw call بدل 103، من غير ظل العربيات"}
